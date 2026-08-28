@@ -14,6 +14,11 @@ struct NotchRootView: View {
         ZStack(alignment: .top) {
             NotchPanelShape()
                 .fill(Color.black)
+                .opacity(presentation.phase.surfaceOpacity)
+                .animation(
+                    .timingCurve(0.22, 1, 0.36, 1, duration: 0.1),
+                    value: presentation.phase
+                )
 
             VStack(spacing: 0) {
                 Color.clear

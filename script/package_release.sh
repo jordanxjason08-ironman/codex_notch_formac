@@ -3,7 +3,7 @@ set -euo pipefail
 
 APP_EXECUTABLE="CodexNotch"
 APP_DISPLAY_NAME="Codex Notch"
-VERSION="0.1.0"
+VERSION="0.2.0"
 SIGN_IDENTITY="${CODEX_NOTCH_SIGN_IDENTITY:--}"
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -38,7 +38,7 @@ trap cleanup EXIT
 rm -rf "$APP_BUNDLE"
 rm -rf "$LEGACY_DEBUG_APP"
 rm -rf "$LEGACY_RELEASE_DIR"
-rm -f "$DMG_PATH"
+find "$DIST_DIR" -maxdepth 1 -type f -name 'Codex-Notch-*.dmg' -delete
 mkdir -p "$APP_MACOS" "$APP_RESOURCES" "$DMG_ROOT"
 
 cp "$BUILD_BINARY" "$APP_MACOS/$APP_EXECUTABLE"

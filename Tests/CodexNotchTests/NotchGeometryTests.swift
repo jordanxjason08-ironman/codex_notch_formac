@@ -31,3 +31,13 @@ struct NotchGeometryTests {
         #expect(geometry.expandedFrame.maxX == 684)
     }
 }
+
+struct PanelPhaseTests {
+    @Test
+    func onlyTheCollapsedSurfaceIsTransparent() {
+        #expect(PanelPhase.collapsed.surfaceOpacity == 0)
+        #expect(PanelPhase.opening.surfaceOpacity == 1)
+        #expect(PanelPhase.expanded.surfaceOpacity == 1)
+        #expect(PanelPhase.closing.surfaceOpacity == 1)
+    }
+}

@@ -14,7 +14,7 @@
 - 纯黑面板先横向延展，再向下展开。
 - 优先显示等待确认、运行中和最近的 Codex 任务。
 - 点击任务后通过 `codex://threads/<id>` 打开 Codex 对应任务。
-- 收起态隐藏在实体刘海内部，保留系统原生弧线。
+- 收起态完全透明，保留系统原生刘海与弧线。
 - 每两秒只读刷新一次，不修改 Codex 任务数据。
 
 ## 系统要求
@@ -55,4 +55,4 @@ swift test
 ./script/package_release.sh
 ```
 
-输出目录只保留 `dist/Codex Notch.app` 和 `dist/Codex-Notch-0.1.0.dmg`。如果本机有 Developer ID Application 证书，可通过 `CODEX_NOTCH_SIGN_IDENTITY` 指定证书名称后重新打包；正式外部分发还需要 Apple 公证。
+输出目录只保留 `dist/Codex Notch.app` 和当前版本的 DMG。当前版本输出为 `dist/Codex-Notch-0.2.0.dmg`。如果本机有 Developer ID Application 证书，可通过 `CODEX_NOTCH_SIGN_IDENTITY` 指定证书名称后重新打包；正式外部分发还需要 Apple 公证。

@@ -5,6 +5,10 @@ enum PanelPhase: Equatable {
     case opening
     case expanded
     case closing
+
+    var surfaceOpacity: Double {
+        self == .collapsed ? 0 : 1
+    }
 }
 
 @MainActor

@@ -1,4 +1,4 @@
-Codex Notch 0.1.0
+Codex Notch 0.2.0
 
 系统要求
 • macOS 14 或更高版本
